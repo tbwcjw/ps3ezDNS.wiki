@@ -4,8 +4,9 @@ All control labels are colored to match their corresponding buttons.
 
 On the right hand side of ezDNS we display the specific controls.
 * Start: Create Profile
-* Select: Exit ezDNS.
-* It is recommended that you exit ezDNS in this manner, to avoid losing unsaved changes.
+* Select: Exit ezDNS.*
+
+*It is recommended that you exit ezDNS in this manner, to avoid losing unsaved changes.
 * Up/Down: Move the selector 'cursor' in the table.
 * Cross: Select profile (this will bring up the activation confirmation dialog).
 * Circle: Delete profile (this will bring up the deletion confirmation dialog).
