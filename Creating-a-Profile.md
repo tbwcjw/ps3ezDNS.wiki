@@ -13,3 +13,9 @@
 **"X DNS address has incorrect length."**: ensure the field is in the correct format.
 
 **"X DNS address is invalid."**: ensure the field is in the correct format. Must be a valid IP address.
+
+Empty profile creation dialog:
+![empty profile creation dialog](https://raw.githubusercontent.com/tbwcjw/ps3ezDNS/refs/heads/main/assets/profile_creation_empty.png)
+
+Filled profile creation dialog:
+![empty profile creation dialog](https://raw.githubusercontent.com/tbwcjw/ps3ezDNS/refs/heads/main/assets/profile_creation_filled.png)
