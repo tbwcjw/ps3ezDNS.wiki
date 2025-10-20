@@ -1,0 +1,1 @@
+Next: [First Run](https://github.com/tbwcjw/ps3ezDNS/wiki/First-Run)
