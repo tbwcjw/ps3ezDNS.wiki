@@ -23,3 +23,5 @@ Below this are simple explainations of DNS modes, "Beeps" the application uses f
 ezDNS has a limit of 20 unique profiles.
 
 The main section of ezDNS is a table. By default, it shows the "Current" DNS settings used by the system and a "System Default" profile, which uses the Automatic DNS mode and <auto> parameters for primary and secondary DNS addresses.
+
+![ezDNS first run w/dialog](https://raw.githubusercontent.com/tbwcjw/ps3ezDNS/refs/heads/main/assets/firstrun.png)
