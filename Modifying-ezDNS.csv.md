@@ -10,7 +10,20 @@ This file can be manually edited, instead of using [Create a Profile](https://gi
 
 ```
 name,primary,secondary
-google,8.8.8.8,8.8.4.4
-cloudflare,1.1.1.1,1.0.0.1
-PSORG,185.194.142.4,8.8.8.8
+Google,8.8.8.8,8.8.4.4
+Cloudflare,1.1.1.1,1.0.0.1
 ```
+### Community DNS Game Servers
+
+```
+DemonSouls,142.93.245.186,1.1.1.1
+ModNation,45.32.179.33,1.1.1.1
+PSRewired,67.222.156.250,1.1.1.1
+PSOne,185.194.142.4,1.1.1.1
+PSORG,51.79.41.185,1.1.1.1
+```
+[Demon Souls](https://thearchstones.com/)
+[ModNation Racers](https://mnrrevival.derole.net/)
+[PSRewired](https://psrewired.com/)
+[PSOne](https://psone.online/home)
+[PSOrg](https://github.com/PSOnlineReturnalGaming)
