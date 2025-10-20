@@ -8,4 +8,4 @@
 7. Press triangle, and press X on `Install`.
 8. After installation, ezDNS will appear under the `Network` category in the XMB.
 
-You are now ready to continue.
+You are now ready to run ezDNS. See [First Run](https://github.com/tbwcjw/ps3ezDNS/wiki/First-Run).
