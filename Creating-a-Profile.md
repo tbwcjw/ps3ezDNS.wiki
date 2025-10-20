@@ -2,7 +2,7 @@
 2. Press Cross on each field to bring up the on screen keyboard. 
 3. Press Square to save the profile, or Circle to discard the changes and close the dialog.
 
-### Errors:
+### Errors
 
 **"Stored profiles full, remove one first."**: ezDNS can only store 20 profiles.
 
